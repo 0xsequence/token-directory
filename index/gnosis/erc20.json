@@ -262,6 +262,18 @@
           "useOnChainBalance": true
         }
       }
+    },
+    {
+      "chainId": 100,
+      "address": "0x81448004691A1Cb4bD3221A648597fF69BBaDa55",
+      "name": "PUNZI",
+      "symbol": "PUNZI-GNO",
+      "decimals": 18,
+      "logoURI": "https://raw.githubusercontent.com/PUNZIWARS/assets/main/explorer-logos/256/PUNZI-GNO.png",
+      "extensions": {
+        "link": "https://punzi.xyz/chain/gno/",
+        "description": "PUNZI-GNO is one of the 64 PUNZI WARS markets: a bonding-curve token on Gnosis that takes GNO as collateral. Buying mints new tokens on its supply curve; selling to the contract pays out from its own treasury and burns the tokens sold. Ownerless and immutable, with its source verified. A game and an on-chain experiment, not an investment. punzi.xyz"
+      }
     }
   ],
   "version": {

@@ -676,6 +676,54 @@
       "name": "KinToken",
       "symbol": "KIN",
       "decimals": 18
+    },
+    {
+      "chainId": 56,
+      "address": "0x4A39C0Ef9ec68fF2f3325d90c4d0bC7e60baDA55",
+      "name": "PUNZI",
+      "symbol": "PUNZI-ASTER",
+      "decimals": 18,
+      "logoURI": "https://raw.githubusercontent.com/PUNZIWARS/assets/main/explorer-logos/256/PUNZI-ASTER.png",
+      "extensions": {
+        "link": "https://punzi.xyz/chain/aster/",
+        "description": "PUNZI-ASTER is one of the 64 PUNZI WARS markets: a bonding-curve token on BNB Chain that takes ASTER as collateral. Buying mints new tokens on its supply curve; selling to the contract pays out from its own treasury and burns the tokens sold. Ownerless and immutable, with its source verified. A game and an on-chain experiment, not an investment. punzi.xyz"
+      }
+    },
+    {
+      "chainId": 56,
+      "address": "0x8349Ea1d18730476a72808E216b4a5C8a7BaDa55",
+      "name": "PUNZI",
+      "symbol": "PUNZI-BNB",
+      "decimals": 18,
+      "logoURI": "https://raw.githubusercontent.com/PUNZIWARS/assets/main/explorer-logos/256/PUNZI-BNB.png",
+      "extensions": {
+        "link": "https://punzi.xyz/chain/bnb/",
+        "description": "PUNZI-BNB is one of the 64 PUNZI WARS markets: a bonding-curve token on BNB Chain that takes BNB as collateral. Buying mints new tokens on its supply curve; selling to the contract pays out from its own treasury and burns the tokens sold. Ownerless and immutable, with its source verified. A game and an on-chain experiment, not an investment. punzi.xyz"
+      }
+    },
+    {
+      "chainId": 56,
+      "address": "0x24Cb81517ABccD3838eD25aAa8C3B0ab9abadA55",
+      "name": "PUNZI",
+      "symbol": "PUNZI-CAKE",
+      "decimals": 18,
+      "logoURI": "https://raw.githubusercontent.com/PUNZIWARS/assets/main/explorer-logos/256/PUNZI-CAKE.png",
+      "extensions": {
+        "link": "https://punzi.xyz/chain/cake/",
+        "description": "PUNZI-CAKE is one of the 64 PUNZI WARS markets: a bonding-curve token on BNB Chain that takes Cake as collateral. Buying mints new tokens on its supply curve; selling to the contract pays out from its own treasury and burns the tokens sold. Ownerless and immutable, with its source verified. A game and an on-chain experiment, not an investment. punzi.xyz"
+      }
+    },
+    {
+      "chainId": 56,
+      "address": "0x785729B0FacAa0a9b47122984F891d3cd7bada55",
+      "name": "PUNZI",
+      "symbol": "PUNZI-USDT",
+      "decimals": 18,
+      "logoURI": "https://raw.githubusercontent.com/PUNZIWARS/assets/main/explorer-logos/256/PUNZI-USDT.png",
+      "extensions": {
+        "link": "https://punzi.xyz/chain/usdt/",
+        "description": "PUNZI-USDT is one of the 64 PUNZI WARS markets: a bonding-curve token on BNB Chain that takes USDT as collateral. Buying mints new tokens on its supply curve; selling to the contract pays out from its own treasury and burns the tokens sold. Ownerless and immutable, with its source verified. A game and an on-chain experiment, not an investment. punzi.xyz"
+      }
     }
   ],
   "version": {

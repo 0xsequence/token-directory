@@ -89,6 +89,18 @@
         "featured": true,
         "featureIndex": 5
       }
+    },
+    {
+      "chainId": 80094,
+      "address": "0x05D09346f79cAe46196c3BbFF0D901d43cbADa55",
+      "name": "PUNZI",
+      "symbol": "PUNZI-BERA",
+      "decimals": 18,
+      "logoURI": "https://raw.githubusercontent.com/PUNZIWARS/assets/main/explorer-logos/256/PUNZI-BERA.png",
+      "extensions": {
+        "link": "https://punzi.xyz/chain/bera/",
+        "description": "PUNZI-BERA is one of the 64 PUNZI WARS markets: a bonding-curve token on Berachain that takes BERA as collateral. Buying mints new tokens on its supply curve; selling to the contract pays out from its own treasury and burns the tokens sold. Ownerless and immutable, with its source verified. A game and an on-chain experiment, not an investment. punzi.xyz"
+      }
     }
   ],
   "version": {
