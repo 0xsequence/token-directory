@@ -708,6 +708,18 @@
       "name": "Pepe",
       "symbol": "PEPE",
       "decimals": 18
+    },
+    {
+      "chainId": 43114,
+      "address": "0x56861a48dF5014d080BaF21E412F0D7AbBBAda55",
+      "name": "PUNZI",
+      "symbol": "PUNZI-AVAX",
+      "decimals": 18,
+      "logoURI": "https://raw.githubusercontent.com/PUNZIWARS/assets/main/explorer-logos/256/PUNZI-AVAX.png",
+      "extensions": {
+        "link": "https://punzi.xyz/chain/avax/",
+        "description": "PUNZI-AVAX is one of the 64 PUNZI WARS markets: a bonding-curve token on Avalanche that takes AVAX as collateral. Buying mints new tokens on its supply curve; selling to the contract pays out from its own treasury and burns the tokens sold. Ownerless and immutable, with its source verified. A game and an on-chain experiment, not an investment. punzi.xyz"
+      }
     }
   ]
 }

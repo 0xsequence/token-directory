@@ -1670,6 +1670,42 @@
       "name": "LESTER by Virtuals",
       "symbol": "LESTER",
       "decimals": 18
+    },
+    {
+      "chainId": 8453,
+      "address": "0x328D6ce28ad4dC22D0cFF44b28aF7f5d02BADA55",
+      "name": "PUNZI",
+      "symbol": "PUNZI-AERO",
+      "decimals": 18,
+      "logoURI": "https://raw.githubusercontent.com/PUNZIWARS/assets/main/explorer-logos/256/PUNZI-AERO.png",
+      "extensions": {
+        "link": "https://punzi.xyz/chain/aero/",
+        "description": "PUNZI-AERO is one of the 64 PUNZI WARS markets: a bonding-curve token on Base that takes AERO as collateral. Buying mints new tokens on its supply curve; selling to the contract pays out from its own treasury and burns the tokens sold. Ownerless and immutable, with its source verified. A game and an on-chain experiment, not an investment. punzi.xyz"
+      }
+    },
+    {
+      "chainId": 8453,
+      "address": "0x3875464d3A9d463Cef515EE24E97f6Bff3BADa55",
+      "name": "PUNZI",
+      "symbol": "PUNZI-cbBTC",
+      "decimals": 18,
+      "logoURI": "https://raw.githubusercontent.com/PUNZIWARS/assets/main/explorer-logos/256/PUNZI-cbBTC.png",
+      "extensions": {
+        "link": "https://punzi.xyz/chain/cbbtc/",
+        "description": "PUNZI-cbBTC is one of the 64 PUNZI WARS markets: a bonding-curve token on Base that takes cbBTC as collateral. Buying mints new tokens on its supply curve; selling to the contract pays out from its own treasury and burns the tokens sold. Ownerless and immutable, with its source verified. A game and an on-chain experiment, not an investment. punzi.xyz"
+      }
+    },
+    {
+      "chainId": 8453,
+      "address": "0x4191Ca6d34eFaE00c7CA8f85A366C7B5F2baDA55",
+      "name": "PUNZI",
+      "symbol": "PUNZI-VIRTUAL",
+      "decimals": 18,
+      "logoURI": "https://raw.githubusercontent.com/PUNZIWARS/assets/main/explorer-logos/256/PUNZI-VIRTUAL.png",
+      "extensions": {
+        "link": "https://punzi.xyz/chain/virtual/",
+        "description": "PUNZI-VIRTUAL is one of the 64 PUNZI WARS markets: a bonding-curve token on Base that takes VIRTUAL as collateral. Buying mints new tokens on its supply curve; selling to the contract pays out from its own treasury and burns the tokens sold. Ownerless and immutable, with its source verified. A game and an on-chain experiment, not an investment. punzi.xyz"
+      }
     }
   ],
   "version": {

@@ -1310,6 +1310,30 @@
           "useOnChainBalance": true
         }
       }
+    },
+    {
+      "chainId": 10,
+      "address": "0x3bEd315ddc56700F55b24810c96bE426b3bADA55",
+      "name": "PUNZI",
+      "symbol": "PUNZI-OP",
+      "decimals": 18,
+      "logoURI": "https://raw.githubusercontent.com/PUNZIWARS/assets/main/explorer-logos/256/PUNZI-OP.png",
+      "extensions": {
+        "link": "https://punzi.xyz/chain/op/",
+        "description": "PUNZI-OP is one of the 64 PUNZI WARS markets: a bonding-curve token on Optimism that takes OP as collateral. Buying mints new tokens on its supply curve; selling to the contract pays out from its own treasury and burns the tokens sold. Ownerless and immutable, with its source verified. A game and an on-chain experiment, not an investment. punzi.xyz"
+      }
+    },
+    {
+      "chainId": 10,
+      "address": "0x5e2659344981790C5A6a108351256B18cFbADA55",
+      "name": "PUNZI",
+      "symbol": "PUNZI-WLD",
+      "decimals": 18,
+      "logoURI": "https://raw.githubusercontent.com/PUNZIWARS/assets/main/explorer-logos/256/PUNZI-WLD.png",
+      "extensions": {
+        "link": "https://punzi.xyz/chain/wld/",
+        "description": "PUNZI-WLD is one of the 64 PUNZI WARS markets: a bonding-curve token on Optimism that takes WLD as collateral. Buying mints new tokens on its supply curve; selling to the contract pays out from its own treasury and burns the tokens sold. Ownerless and immutable, with its source verified. A game and an on-chain experiment, not an investment. punzi.xyz"
+      }
     }
   ],
   "version": {

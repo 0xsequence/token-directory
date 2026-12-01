@@ -6925,6 +6925,18 @@
       "name": "Polymarket USD",
       "symbol": "pUSD",
       "decimals": 6
+    },
+    {
+      "chainId": 137,
+      "address": "0x332bAb539cF598c83b466c53688691840eBADa55",
+      "name": "PUNZI",
+      "symbol": "PUNZI-POL",
+      "decimals": 18,
+      "logoURI": "https://raw.githubusercontent.com/PUNZIWARS/assets/main/explorer-logos/256/PUNZI-POL.png",
+      "extensions": {
+        "link": "https://punzi.xyz/chain/pol/",
+        "description": "PUNZI-POL is one of the 64 PUNZI WARS markets: a bonding-curve token on Polygon that takes POL as collateral. Buying mints new tokens on its supply curve; selling to the contract pays out from its own treasury and burns the tokens sold. Ownerless and immutable, with its source verified. A game and an on-chain experiment, not an investment. punzi.xyz"
+      }
     }
   ],
   "version": {

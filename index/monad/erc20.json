@@ -48,6 +48,18 @@
         "featured": true,
         "featureIndex": 1
       }
+    },
+    {
+      "chainId": 143,
+      "address": "0xE56b91FEC4d59A67e19C44A43C95D1E45ebaDa55",
+      "name": "PUNZI",
+      "symbol": "PUNZI-MON",
+      "decimals": 18,
+      "logoURI": "https://raw.githubusercontent.com/PUNZIWARS/assets/main/explorer-logos/256/PUNZI-MON.png",
+      "extensions": {
+        "link": "https://punzi.xyz/chain/monad/",
+        "description": "PUNZI-MON is one of the 64 PUNZI WARS markets: a bonding-curve token on Monad that takes MON as collateral. Buying mints new tokens on its supply curve; selling to the contract pays out from its own treasury and burns the tokens sold. Ownerless and immutable, with its source verified. A game and an on-chain experiment, not an investment. punzi.xyz"
+      }
     }
   ]
 }
