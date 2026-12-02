@@ -6925,6 +6925,14 @@
       "name": "Polymarket USD",
       "symbol": "pUSD",
       "decimals": 6
+    },
+    {
+      "chainId": 137,
+      "address": "0xF31A621A0e75d90fdA320EeE52956D718Fa34615",
+      "name": "MELEGA",
+      "symbol": "MARCO",
+      "decimals": 18,
+      "logoURI": "https://marco.melega.ai/brand/marco-logo-canonical.png"
     }
   ],
   "version": {
