@@ -1670,6 +1670,18 @@
       "name": "LESTER by Virtuals",
       "symbol": "LESTER",
       "decimals": 18
+    },
+    {
+      "chainId": 8453,
+      "address": "0x887a50b44938365c64a03291736d0b128c3130ed",
+      "name": "Wrapped Quantum Solution Coin",
+      "symbol": "wQSC",
+      "decimals": 18,
+      "logoURI": "https://quantum-solution-coin-explorer.webmaster-bc8.workers.dev/brand/qsc-logo-200.png",
+      "extensions": {
+        "link": "https://quantum-solution-coin-explorer.webmaster-bc8.workers.dev/",
+        "description": "Custodial 1:1 wrapped version of Quantum Solution Coin (QSC, chain 7217) on Base. Backed by QSC locked on the QSC chain; mint and burn are run by the QSC team's relayer and a Safe multisig. New token with about US$10 of liquidity in one Uniswap v3 pool. No third-party audit. Source verified on Sourcify."
+      }
     }
   ],
   "version": {
