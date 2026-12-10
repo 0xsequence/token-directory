@@ -1592,6 +1592,14 @@
       "symbol": "BND",
       "decimals": 18,
       "logoURI": "https://cdn.robinhood.com/ncw_assets/logos/0x2f62fc9fabb470c690f141c28340ed832bb27020.png"
+    },
+    {
+      "chainId": 4663,
+      "address": "0x803925DacEcCc32343cdac0C731dB07a1A384bFB",
+      "name": "MELEGA",
+      "symbol": "MARCO",
+      "decimals": 18,
+      "logoURI": "https://marco.melega.ai/brand/marco-logo-canonical.png"
     }
   ],
   "version": {

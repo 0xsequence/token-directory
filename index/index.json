@@ -295,7 +295,7 @@
     "robinhood": {
       "chainId": 4663,
       "tokenLists": {
-        "erc20.json": "d37b3a2e4f463a95ff057f8f1589e121170a9c076250f746c4cec60943b2fec1"
+        "erc20.json": "c42895f28efcc6d2c256d5a095eeed1e592eee679b948f0e6d9fd9724e8cf459"
       }
     },
     "sandbox-testnet": {
