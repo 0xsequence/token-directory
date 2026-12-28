@@ -150,7 +150,7 @@
       "chainId": 56,
       "tokenLists": {
         "erc1155.json": "ae7818922dbfa44cc008d2a1efc4bf0a6545f92c66fe2ee2596d75be78892bc6",
-        "erc20.json": "9d56454ab01767ed8c79c5e9c56cb6cb9e53a14bc6100f6c84f01b0c96b34322",
+        "erc20.json": "496038701ac8788d16c6a32d16cb3e21267f5ea3fef22dbcb0b603d615711c7b",
         "erc721.json": "e5471df6794131d1eb8a2a03a5984052a87015b5c1b204eb98762b492ecac91e",
         "misc.json": "bf2fb3b03bd2fdda14b8b13075d0e4bbe3eef0daf4bf83f1a6125d9939cf4e86"
       }
