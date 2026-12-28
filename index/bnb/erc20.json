@@ -676,6 +676,18 @@
       "name": "KinToken",
       "symbol": "KIN",
       "decimals": 18
+    },
+    {
+      "chainId": 56,
+      "address": "0x2AbE412185365e04BA3998C894Fc616Ee58E8b89",
+      "name": "Vestria",
+      "symbol": "VRIA",
+      "decimals": 18,
+      "logoURI": "https://vestrionis.io/vestria-ticker-400.png",
+      "extensions": {
+        "link": "https://vestrionis.io/",
+        "description": "Vestria (VRIA) is the BEP-20 token of Vestrionis, a DeFi platform on BNB Smart Chain offering fixed-term liquidity vaults with soulbound receipts."
+      }
     }
   ],
   "version": {
